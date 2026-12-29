@@ -20,29 +20,29 @@ heros:
     peel: Baca dan diskusikan
     desc: Panduan praktis yang mudah diikuti, mulai dari pengaturan dasar hingga tips   penggunaan harian di Radova Linux.
 owner: gibran-zizzami
-description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
+description: "Radova Linux Single Boot Installation Guide"
 ---
 
 ## Preparation
-To download the Radova Linux ISO, you can visit the [Radova](https://radova.org/) website and click the download button.
+First, download the Radova Linux ISO file from the official website [Radova](https://radova.org/) Click the download button to start downloading the ISO file.
 ![download link](link-download.jpeg)
 
-After downloading the ISO file, you will need to write the Linux Radova ISO to a flash drive. Download Rufus from the official website [Download Rufus](https://rufus.ie/en/) by clicking the download link.
+After downloading the ISO file, you need to copy it to a USB flash drive so you can use it to install Radova Linux. To do this, download Rufus from its official website:[Download Rufus](https://rufus.ie/en/)
 ![rufus 1](rufus-1.png)
 
 Once you have clicked download, select the "rufus-4.16.exe" file.
 ![rufus 2](rufus-2.png)
 
-Next, launch the application. The interface should appear as shown below; click the "SELECT" button.
+Once the download is complete, open Rufus. You will see a window like the one below. Click the SELECT button to choose your ISO file.
 ![rufus 3](rufus-3.png)
 
-Choose the Linux Radova ISO file that you previously downloaded.
+Find and select the Radova Linux ISO file that you downloaded earlier.
 ![rufus 4](rufus-4.png)
 
 Then, select "GPT" under the "Partition scheme" option.
 ![rufus 5](rufus-5.png)
 
-The setup should look like this; click the "START" button.
+The setup should look like this and then click the "START" button.
 ![rufus 6](rufus-6.png)
 
 Select the top option to begin the process of writing the ISO to your flash drive.
@@ -52,14 +52,14 @@ A warning will appear, indicating that this process will erase all existing data
 ![rufus 8](rufus-8.png)
 
 ## Step 1
-Enter the Radova installation by selecting Radova install menu (X86_64, UEFI) as shown in the image below.
+Restart your PC or laptop and boot from the USB flash drive. When the boot menu appears, select Radova install menu (X86_64, UEFI) to start the installation.
 ![initial screen](tampilan-awal.jpg)
 
-This is the screen shown once you enter the installer, as seen in the image below.
+After selecting the option, you will enter the Radova Linux installation environment. The screen should look like the image below.
 ![screen upon entering the installer](tampilan-saat-masuk-ke-instalasi.jpg)
 
 ## Step 2
-Once you are in the installer, type "radova-install" to begin the installation.
+Once you enter the installation environment, type the following command: radova-install and then press Enter to start the installer.
 ![type radova-install](ketik-radova-install.jpg)
 
 ## Step 3
@@ -67,18 +67,18 @@ After typing "radova-install", you will be asked to select the PC or laptop stor
 ![free space selection](pemilihan-free-space.png)
 
 ## Step 4
-Next, enter a username for your Radova Linux system.
+Next, enter a username for your Radova Linux. This username will be used when you log in to your system.
 ![username input](input-username.jpg)
 
 Here is an example of how to enter it:
 ![username input example](contoh-input-username.jpg)
 
 ## Step 5
-After entering your username, create a password for your Radova Linux system. Nothing will appear while you type the password, so this is not an error.
+After entering your username, create a password for your Radova Linux system. Do not worry if nothing appears on the screen while typing. This is normal and your password is still being entered.
 ![password input](input-password.jpg)
 
 ## Step 6
-After creating a password, set a hostname to give your laptop or PC a name. You are free to choose any hostname you prefer.
+Next, enter a hostname for your PC or laptop. A hostname is simply the name used to identify your computer on the network. You can choose any name you like.
 ![hostname input](input-hostname.jpg)
 
 Here is an example of how to enter the hostname:
