@@ -64,7 +64,7 @@ Once you are in the installer, type "radova-install" to begin the installation.
 
 ## Step 3
 After typing "radova-install", you will be asked to select the PC or laptop storage to use for installing Radova. Since you are installing it with no other operating system, click "Yes, install".
-![free space selection](pemilihan-free-space.jpg)
+![free space selection](pemilihan-free-space.png)
 
 ## Step 4
 Next, enter a username for your Radova Linux system.
