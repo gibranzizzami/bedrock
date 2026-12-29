@@ -24,25 +24,25 @@ description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang 
 ---
 
 ## Persiapan
-Untuk download iso Linux Radova anda bisa mengakses ke website [radova](https://radova.org/) lalu klik tombol download.
+Pertama, unduh file ISO Radova Linux melalui situs resminya, yaitu [radova](https://radova.org/) Klik tombol Download untuk memulai proses pengunduhan file ISO.
 ![link download](link-download.jpeg)
 
-Setelah anda mendownload iso, kemudian anda menginput iso Linux Radova ke dalam flashdisk. Download Rufus melalui website [Download Rufus](https://rufus.ie/en/), kemudian klik download
+Setelah file ISO berhasil diunduh, kamu perlu memasukkannya ke dalam flashdisk agar dapat digunakan untuk menginstal Radova Linux. Untuk melakukannya, unduh aplikasi Rufus melalui situs resminya: [Download Rufus](https://rufus.ie/en/), kemudian klik download
 ![rufus 1](rufus-1.png)
 
-Setelah anda klik download, anda klik bagian "rufus-4.16.exe"
+Setelah membuka halaman unduhan, pilih dan unduh file "rufus-4.16.exe".
 ![rufus 2](rufus-2.png)
 
-Setelah itu, anda jalankan aplikasi nya dan tampilannya akan seperti gambar di bawah lalu klik tombol SELECT
+Jika proses pengunduhan sudah selesai, buka aplikasi Rufus. Tampilan aplikasi akan terlihat seperti gambar di bawah ini. Kemudian, klik tombol SELECT untuk memilih file ISO.
 ![rufus 3](rufus-3.png)
 
-Lalu anda pilih iso Linux Radova yang telah anda download
+Cari dan pilih file ISO Radova Linux yang sebelumnya sudah kamu unduh.
 ![rufus 4](rufus-4.png)
 
 Kemudian anda pilih GPT pada bagian Partition Schema
 ![rufus 5](rufus-5.png)
 
-Hasilnya akan seperti ini dan anda klik tombol start 
+Pastikan pengaturan Rufus sudah sesuai dengan gambar berikut. Jika sudah, klik tombol START untuk memulai proses.
 ![rufus 6](rufus-6.png)
 
 Pada opsi ini anda pilih opsi yang paling atas artinya anda akan memulai pembuatan iso pada flashdisk anda
@@ -81,7 +81,7 @@ Lalu setelah masuk instalasi, ketik "radova-install" untuk memulai penginstalan
 ![ketik radova install](ketik-radova-install.jpg)
 
 ## Langkah ketiga
-Setelah anda mengetik "radova-install" anda akan diminta penyimpanan pc atau laptop yang akan anda gunakan untuk instalasi Radova. Anda pilih partisi atau penyimpanan yang telah anda buat tadi
+Setelah menjalankan perintah radova-install, kamu akan diminta memilih lokasi penyimpanan yang akan digunakan untuk memasang Linux Radova. Pilih partisi atau ruang penyimpanan Unallocated yang sudah kamu buat sebelumnya melalui Disk Management. Pastikan kamu memilih ruang penyimpanan yang benar agar instalasi tidak mengganggu partisi Windows atau data lainnya.
 ![pemilihan free space](pemilihan-free-space-dual-boot.jpeg)
 
 ## Langkah keempat
@@ -92,7 +92,7 @@ contoh penginputannya seperti ini
 ![contoh input username](contoh-input-username.jpg)
 
 ## Langkah kelima
-Setelah anda mengisi username, anda membuat password untuk Linux Radova anda. Saat mengisi password, memang tidak muncul apa-apa, jadi itu bukanlah error
+Setelah memasukkan username, kamu akan diminta membuat password atau kata sandi untuk akun Linux Radova. Masukkan password yang ingin digunakan, kemudian tekan Enter. Tidak perlu khawatir jika karakter password tidak terlihat saat diketik. Hal tersebut merupakan kondisi normal, bukan kesalahan atau error pada sistem.
 ![input password](input-password.jpg)
 
 ## Langkah keenam 
