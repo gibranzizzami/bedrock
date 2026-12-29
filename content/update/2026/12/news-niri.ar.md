@@ -6,18 +6,18 @@ feat:
 meta:
   file: "niri-scrollable-tiling.png"
   desc: "لافتة لبيئة Niri لسطح المكتب بنظام التبليط القابل للتمرير في نظام رادوفا"
-draft: true
+draft: false
 title: "رادوفا لينكس تعتمد Niri بيئةً لسطح المكتب"
 terms: "سطح المكتب"
 issue:
-- "niri"
-- "wayland"
-- "التبليط القابل للتمرير"
-- "بيئة سطح المكتب"
+  - "niri"
+  - "wayland"
+  - "التبليط القابل للتمرير"
+  - "بيئة سطح المكتب"
 owner:
-- "muhammad-rafly"
-- "muhammad-ridho-nur-islam"
-- "muhammad-suyuthi-alkautsar"
+  - "muhammad-rafly"
+  - "muhammad-ridho-nur-islam"
+  - "muhammad-suyuthi-alkautsar"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "وقع الاختيار على Niri لأنه أسرع من Hyprland ويرتب النوافذ إلى الجانب ويوفر اختصارات لفتح التطبيقات."

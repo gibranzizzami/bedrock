@@ -1,8 +1,6 @@
-{{- define "title" -}}{{ .Title }}{{ end -}}
+{{- define "inline_head" -}}
 
-{{- define "inline" -}}
-
-    {{- with resources.Get "script/model/upfront/head.scss" -}}
+    {{- with resources.Get "script/parent/homes/head.scss" -}}
         {{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
         {{ $css := . | css.Sass $opt }}
         <style id="page-css-critical">{{ $css.Content | safeCSS }}</style>
@@ -10,36 +8,33 @@
 
 {{- end -}}
 
-{{- define "data" }} data-page="index" {{ end -}}
-
-{{- define "main" -}}
-    
-    {{- partial "modul/section/heroest.html" . -}}
-    {{- partial "parent/upfront/chapter.html" . -}}
-    {{- partial "parent/upfront/raileds.html" . -}}
-    {{- partial "parent/upfront/leaders.html" . -}}
-    {{- partial "parent/upfront/diciple.html" . -}}
-    {{- partial "parent/upfront/preview.html" . -}}
-    {{- partial "parent/upfront/feature.html" . -}}
-
+{{- define "inline_main" -}}
+    <main class="home">
+        {{- partial "model/block/hero.html"  . -}}
+        {{- partial "parent/homes/lead.html" . -}}
+        {{- partial "parent/homes/slep.html" . -}}
+        {{- partial "parent/homes/laed.html" . -}}
+        {{- partial "parent/homes/fare.html" . -}}
+        {{- partial "parent/homes/prev.html" . -}}
+        {{- partial "parent/homes/apps.html" . -}}
+    </main>
 {{- end -}}
 
 
-{{- define "defers" -}}
+{{- define "inline_foot" -}}
 
-    {{- with resources.Get "script/model/upfront/defe.scss" -}}
-        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/defer.css" "outputStyle" "compressed" -}}
+    {{- with resources.Get "script/parent/homes/defe.scss" -}}
+        {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/foot.css" "outputStyle" "compressed" -}}
         {{- $css := . | css.Sass $opt | resources.Fingerprint -}}
         <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
     {{ end }}
 
-    {{- with resources.Get "script/model/upfront/defe.js" -}}
+    {{- with resources.Get "script/parent/homes/defe.js" -}}
         {{- $jsx := . -}}
         {{- if hugo.IsProduction -}}
         {{- $jsx = . | minify | fingerprint -}}
         {{- end -}}
         <script id="jsx-core" src="{{ $jsx.RelPermalink }}" {{ if hugo.IsProduction }}integrity="{{ $jsx.Data.Integrity }}" crossorigin="anonymous"{{ end }} defer></script>
     {{- end -}}
-
 
 {{- end -}}

@@ -6,7 +6,7 @@ feat:
 meta:
   file: "login.png"
   desc: "login radova"
-draft: true
+draft: false
 title: "Radova Linux hadirkan tampilan login lebih personal dengan Noctalia Greeter"
 terms: "Desktop"
 issue:
@@ -15,8 +15,8 @@ issue:
   - "login manager"
   - "antarmuka"
 owner:
-- "dimas-yoga-irtanto"
-- "muhammad-ridho-nur-islam"
+  - "dimas-yoga-irtanto"
+  - "muhammad-ridho-nur-islam"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "Radova menyesuaikan Noctalia Greeter sebagai login manager, termasuk memindahkan tombol power ke tengah bawah layar."

@@ -6,7 +6,7 @@ feat:
 meta:
   file: "niri-scrollable-tiling.png"
   desc: "Banner Niri, desktop scrollable-tiling di Radova OS"
-draft: true
+draft: false
 title: "Radova Linux mengadopsi Niri sebagai desktop environment"
 terms: "Desktop"
 issue:
@@ -15,8 +15,8 @@ issue:
   - "scrollable tiling"
   - "desktop environment"
 owner:
-- "muhammad-rafly"
-- "muhammad-ridho-nur-islam"
+  - "muhammad-rafly"
+  - "muhammad-ridho-nur-islam"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "Niri dipilih karena lebih kencang daripada Hyprland, menata jendela ke samping, dan menyediakan shortcut untuk membuka aplikasi."

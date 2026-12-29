@@ -1,8 +1,6 @@
-{{- define "title" -}}{{ .Title }}{{ end -}}
+{{- define "inline_head" -}}
 
-{{- define "inline" -}}
-
-    {{- with resources.Get "script/model/docuse/head.scss" -}}
+    {{- with resources.Get "script/modul/docuse/head.scss" -}}
         {{ $opt := dict "transpiler" "dartsass" "outputStyle" "compressed" }}
         {{ $css := . | css.Sass $opt }}
         <style id="page-css-critical">{{ $css.Content | safeCSS }}</style>
@@ -10,17 +8,16 @@
 
 {{- end -}}
 
-{{- define "data" }} data-page="index" {{ end -}}
 
-{{- define "main" -}}
+{{- define "inline_main" -}}
 
     <div class="main docuse">
-        {{- partial "model/docuse/heroes.html" . -}}
+        {{- partial "modul/docuse/hero.html" . -}}
     </div>
 
 {{- end -}}
 
-{{- define "defers" -}}
+{{- define "inline_foot" -}}
 
     {{- with resources.Get "script/model/docuse/defe.scss" -}}
         {{- $opt := dict "transpiler" "dartsass" "targetPath" "css/docuse.css" "outputStyle" "compressed" -}}
@@ -28,7 +25,7 @@
         <link id="page-css-deferer" rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
     {{ end }}
 
-    {{- with resources.Get "script/model/docuse/defe.js" -}}
+    {{- with resources.Get "script/modul/docuse/defe.js" -}}
         {{- $jsx := . -}}
         {{- if hugo.IsProduction -}}
         {{- $jsx = . | minify | fingerprint -}}

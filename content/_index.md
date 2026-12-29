@@ -1,5 +1,5 @@
 ---
-title: "Radova Release Chapters"
+title: "Being Free"
 heros:
     lead_bold: Just As Simple
     lead_base: As That
@@ -113,5 +113,5 @@ feat_2:
           stat: false
           desc: Use ready-made system images to simplify installation and device recovery in minutes.
 
-description: "Daftar rilis resmi Radova Linux berbasis chapter kepulauan Jepang dengan dukungan LTS dan pembaruan keamanan bulanan."
+description: "No Single Blueprint Fits Every Need. Trying Hard At The Freedom Layer."
 ---

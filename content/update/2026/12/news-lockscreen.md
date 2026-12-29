@@ -6,7 +6,7 @@ feat:
 meta:
   file: "lockscreen.png"
   desc: "lockscreen radova"
-draft: true
+draft: false
 title: "Radova Linux redesigns login and lock screen to match its design guidelines"
 terms: "Desktop"
 issue:
@@ -15,8 +15,8 @@ issue:
   - "design guideline"
   - "interface"
 owner:
-- "sultan-fajar-ramadhan"
-- "muhammad-ridho-nur-islam"
+  - "sultan-fajar-ramadhan"
+  - "muhammad-ridho-nur-islam"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "Radova Linux overhauls its login and lock screen: rounded corners are unified, card elements are removed, and a new time and date widget is added."

@@ -6,7 +6,7 @@ feat:
 meta:
   file: "zsh.png"
   desc: "Banner terminal Zsh dengan Oh My Zsh"
-draft: true
+draft: false
 title: "Radova Linux memakai Zsh dengan tema strug dari Oh My Zsh"
 terms: "Terminal"
 issue:
@@ -15,8 +15,8 @@ issue:
   - "strug"
   - "terminal"
 owner:
-- "muhammad-rafly"
-- "muhammad-ridho-nur-islam"
+  - "muhammad-rafly"
+  - "muhammad-ridho-nur-islam"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "Zsh dipilih karena auto completion-nya lebih pintar, temanya banyak, dan tampilannya lebih keren serta bebas disesuaikan."

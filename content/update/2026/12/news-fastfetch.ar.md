@@ -6,18 +6,18 @@ feat:
 meta:
   file: "fastfetch.png"
   desc: "fastfetch radova"
-draft: true
+draft: false
 title: "رادوفا تخصص شعار Fastfetch بتصميم ASCII باللون الأحمر"
 terms: "الطرفية"
 issue:
-- "fastfetch"
-- "terminal"
-- "branding"
-- "linux"
+  - "fastfetch"
+  - "terminal"
+  - "branding"
+  - "linux"
 owner: 
-- "muhammad-rafly"
-- "muhammad-ridho-nur-islam"
-- "muhammad-suyuthi-alkautsar"
+  - "muhammad-rafly"
+  - "muhammad-ridho-nur-islam"
+  - "muhammad-suyuthi-alkautsar"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "باتت أداة Fastfetch في رادوفا تعرض شعار رادوفا بتصميم ASCII باللون الأحمر، بدلًا من الشعار الافتراضي لتوزيعات لينكس."

@@ -6,7 +6,7 @@ feat:
 meta:
   file: "fastfetch.png"
   desc: "fastfetch radova"
-draft: true
+draft: false
 title: "Radova kustomisasi logo Fastfetch dengan ASCII berwarna merah"
 terms: "Terminal"
 issue:
@@ -15,8 +15,8 @@ issue:
   - "branding"
   - "linux"
 owner:
-- "muhammad-rafly"
-- "muhammad-ridho-nur-islam"
+  - "muhammad-rafly"
+  - "muhammad-ridho-nur-islam"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "Fastfetch di Radova kini menampilkan logo ASCII Radova berwarna merah, menggantikan logo bawaan distribusi Linux."

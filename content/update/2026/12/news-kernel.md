@@ -6,14 +6,14 @@ feat:
 meta:
   file: "kernel.png"
   desc: "kernel radova"
-draft: true
+draft: false
 title: "Linux Radova kernel officially released, combining performance optimization, security, and AI computing"
 terms: "Kernel"
 issue:
-- "kernel"
-- "linux-tkg"
-- "security"
-- "ai computing"
+  - "kernel"
+  - "linux-tkg"
+  - "security"
+  - "ai computing"
 owner: "muhammad-ridho-nur-islam"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00

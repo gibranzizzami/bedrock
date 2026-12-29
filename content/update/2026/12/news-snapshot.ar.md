@@ -6,18 +6,18 @@ feat:
 meta:
   file: "snapshot.png"
   desc: "snapshot radova"
-draft: true
+draft: false
 title: "رادوفا لينكس تقدم استعادة النظام عبر Btrfs Assistant و Snapper"
 terms: "النظام"
 issue:
-- "لقطات النظام"
-- "btrfs"
-- "snapper"
-- "استعادة النظام"
+  - "لقطات النظام"
+  - "btrfs"
+  - "snapper"
+  - "استعادة النظام"
 owner: 
-- "sultan-fajar-ramadhan"
-- "muhammad-ridho-nur-islam"
-- "muhammad-suyuthi-alkautsar"
+  - "sultan-fajar-ramadhan"
+  - "muhammad-ridho-nur-islam"
+  - "muhammad-suyuthi-alkautsar"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "تضم رادوفا لينكس ميزة لقطات النظام المدمجة مع أداة Btrfs Assistant بوصفها واجهة رسومية وأداة Snapper بوصفها مكونًا خلفيًا."

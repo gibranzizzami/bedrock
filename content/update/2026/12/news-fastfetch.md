@@ -6,17 +6,17 @@ feat:
 meta:
   file: "fastfetch.png"
   desc: "fastfetch radova"
-draft: true
+draft: false
 title: "Radova customizes Fastfetch logo with red ASCII art"
 terms: "Terminal"
 issue:
-- "fastfetch"
-- "terminal"
-- "branding"
-- "linux"
+  - "fastfetch"
+  - "terminal"
+  - "branding"
+  - "linux"
 owner:
-- "muhammad-rafly"
-- "muhammad-ridho-nur-islam"
+  - "muhammad-rafly"
+  - "muhammad-ridho-nur-islam"
 modified: 2026-12-24T23:59:00+07:00
 published: 2026-12-24T23:59:00+07:00
 description: "Fastfetch on Radova now displays a red Radova ASCII logo, replacing the default Linux distribution logo."
